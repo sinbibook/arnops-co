@@ -24,7 +24,7 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta property="og:type" content="website" />
-    <title data-page-title>가평 아르노 애견동반 펜션 - 홈</title>
+    <title data-page-title>가평 아르노 펜션 - 홈</title>
     <link rel="icon" href="data:," />
     <link rel="stylesheet" type="text/css" href="styles/theme.css" />
     <link rel="stylesheet" type="text/css" href="styles/reset.css" />
@@ -37,15 +37,15 @@
     />
     <!-- Open Graph Meta Tags for Social Media -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="가평 아르노 애견동반 펜션 - 홈" />
-  <meta property="og:description" content="사랑하는 반려견과의 선물같은 여행이 되어 줄 가평 아르노 애견동반 펜션입니다. 다양한 부대시설에서 잊지 못할 경험을 해보세요." />
+  <meta property="og:title" content="가평 아르노 펜션 - 홈" />
+  <meta property="og:description" content="사랑하는 사람들과의 선물같은 여행이 되어 줄 가평 아르노 펜션입니다. 다양한 부대시설에서 잊지 못할 경험을 해보세요." />
   <meta property="og:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/04/20/Xp1YVrWmoZud.jpg" />
   <meta property="og:url" content="https://arnops.co.kr" />
 
   <!-- Twitter Card Meta Tags -->
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="가평 아르노 애견동반 펜션 - 홈" />
-  <meta name="twitter:description" content="사랑하는 반려견과의 선물같은 여행이 되어 줄 가평 아르노 애견동반 펜션입니다. 다양한 부대시설에서 잊지 못할 경험을 해보세요." />
+  <meta name="twitter:title" content="가평 아르노 펜션 - 홈" />
+  <meta name="twitter:description" content="사랑하는 사람들과의 선물같은 여행이 되어 줄 가평 아르노 펜션입니다. 다양한 부대시설에서 잊지 못할 경험을 해보세요." />
   <meta name="twitter:image" content="https://bookingplay-media.s3.amazonaws.com/item_images/2026/04/20/Xp1YVrWmoZud.jpg" />
   <meta name="naver-site-verification" content="6f831ebb8559a2cf70341d977a54f721d1179195" />
   <meta name="google-site-verification" content="HaP4G9mxGuvAcqlc0_Ocq0-VIGQmsn_QxtlO6nKUnQQ" />
@@ -56,6 +56,17 @@
       <div id="header-wrap"></div>
 
       <div id="container">
+        <!-- ── 인트로 영상 밴드 ────────────────────────────
+             원본(pumdaps.co.kr)은 #content 앞, 히어로 **위**에 `<video autoplay muted playsinline>`
+             한 장을 통째로 얹는다. `.vimeoWrap` 에는 CSS 규칙이 없어서
+             `<video width="100%">` 가 그대로 문서 흐름에 놓이는 밴드다 (template-G 와 같은 구조).
+             ⚠️ A형은 index.signature 를 안 쓰므로 그 칸의 videos/mediaType 을 영상 칸으로 쓴다.
+             ⚠️ `mediaType` 이 'video' 일 때만 노출한다. 영상 없는 숙소가 정상이라 기본은 숨김이다. -->
+        <!-- data-* : data-index-hero-video-wrap / -video (signature.videos[0], mediaType==='video') -->
+        <div class="vimeoWrap" data-index-hero-video-wrap style="display: none">
+          <video data-index-hero-video width="100%" controls autoplay muted playsinline preload="none"></video>
+        </div>
+
         <section id="content" class="main">
           <!-- s: main_visual -->
           <div class="main_visual visual">
