@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.26.0",
-    "generatedAt": "2026-12-24T01:49:38.198165966Z",
+    "version": "1.27.0",
+    "generatedAt": "2026-12-24T01:52:38.190069682Z",
     "templateType": "trip_a",
     "propertyId": "c4dc39ed-b815-435d-a852-dbe4159e823e",
     "homepageId": "01a18f83-e546-7240-979a-daa626181cbc"
@@ -1263,8 +1263,8 @@
                 "title": "Arno",
                 "images": [
                   {
-                    "id": "01a2a5bd-4a89-725e-94c8-3d57d2f98ce1",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a18f83-e546-7240-979a-daa626181cbc/index_hero/1798076975385-lqt1n78tzn.jpg",
+                    "id": "01a18f87-ec6b-72b8-a50e-2909e3b8066e",
+                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a18f83-e546-7240-979a-daa626181cbc/index_hero/1793409410394-e0cmldp5qm.jpg",
                     "sortOrder": 0,
                     "description": "",
                     "isSelected": true,
@@ -1330,14 +1330,6 @@
                     "id": "01a18f87-e8c7-70c5-8389-71582db63140",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a18f83-e546-7240-979a-daa626181cbc/index_hero/1793409410072-fuzjhfuqwp.jpg",
                     "sortOrder": 8,
-                    "description": "",
-                    "isSelected": true,
-                    "blockId": null
-                  },
-                  {
-                    "id": "01a18f87-ec6b-72b8-a50e-2909e3b8066e",
-                    "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/01a18f83-e546-7240-979a-daa626181cbc/index_hero/1793409410394-e0cmldp5qm.jpg",
-                    "sortOrder": 9,
                     "description": "",
                     "isSelected": true,
                     "blockId": null
